@@ -22,7 +22,6 @@ Through **Verma Technologies**, I explore AI technology and SaaS tools that can 
 
 - Instagram: [@iimurrishii](https://www.instagram.com/iimurrishii)
 - YouTube: [@iimurrishii](https://www.youtube.com/@iimurrishii)
-- Facebook: [Verma Ji](https://www.facebook.com/profile.php?id=61597715918013)
 - GitHub: [@iimurrishii](https://github.com/iimurrishii)
 - Email: [iimurrishii@gmail.com](mailto:iimurrishii@gmail.com)
 
