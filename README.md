@@ -2,8 +2,8 @@
 
 Simple, practical learning for students and curious minds who want to understand **Physics** and **Chemistry** for **BOARD / JEE / NEET** exams, along with the **stock market, trading, money mindset, discipline** and **modern technology** — without hype.
 
-**Instagram:** @iimurrishii  
-**YouTube:** @iimurrishii
+**Instagram:** \@iimurrishii  
+**YouTube:** \@iimurrishii
 
 **Business enquiries:** iimurrishii@gmail.com
 
