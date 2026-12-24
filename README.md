@@ -1,22 +1,23 @@
 # **VERMA TECHNOLOGIES**
 
-**Websites**, **Web Apps**, **Native Apps** and **SaaS Products** — built with clean design, reliable engineering and practical **AI / Software Solutions**.
+**SaaS Product Builder | Website Builder | AI Software Builder**
 
-## **WHAT WE BUILD**
+Building **websites**, **web apps**, **native/mobile apps** and **SaaS products** with clean **UI/UX**, reliable engineering and practical **AI/software solutions**.
 
-- **WEBSITES** — Professional, responsive websites for businesses and brands.
-- **WEB & NATIVE APPS** — Modern applications designed for performance, usability and growth.
-- **SaaS PRODUCTS** — **EduFlow**, **BizFlow**, **LeadFlow** and **GameFlow**.
-- **AI & SOFTWARE SOLUTIONS** — Practical software and AI-powered tools for real business needs.
-- **CLIENT PROJECTS & SUPPORT** — End-to-end project delivery with dependable ongoing support.
+## **SPECIALISATION**
 
-## **SaaS PRODUCTS**
+- **WEB APPS** and **NATIVE / MOBILE APPS**
+- **SaaS PRODUCTS** — **EduFlow**, **BizFlow**, **LeadFlow** and **GameFlow**
+- **AI AUTOMATION** and **AI TOOLS**
+- **UI/UX**, **DASHBOARDS** and **ADMIN PANELS**
+- **APIs** and **INTEGRATIONS**
+- **CLOUD DEPLOYMENT**
+- **CLIENT SOFTWARE SOLUTIONS** and **SUPPORT**
 
-- **EduFlow**
-- **BizFlow**
-- **LeadFlow**
-- **GameFlow**
+## **OPEN TO WORK**
+
+Open to **FREELANCING** and **PROJECT-BASED WORK** — including **client projects** for **startups** and **businesses** needing **websites**, **apps**, **SaaS** or **AI software**.
 
 > This profile contains **readable details only** — **no downloadable code** is provided here.
 
-**Business enquiries:** iimurrishii@gmail.com
+**Business enquiries:** Email **iimurrishii@gmail.com** for **project enquiries**.
